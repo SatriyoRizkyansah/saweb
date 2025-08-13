@@ -2,10 +2,8 @@ import React from "react";
 import Header from "../components/Header";
 import Hero from "../components/Hero";
 import Services from "../components/Services";
-import PortfolioPreview from "../components/PortfolioPreview";
 import About from "../components/About";
-import CallToAction from "../components/CallToAction";
-import Footer from "../components/Footer";
+import Contact from "../components/Contact";
 import ScrollProgress from "../components/ScrollProgress";
 import BackToTop from "../components/BackToTop";
 
@@ -17,11 +15,9 @@ const LandingPage: React.FC = () => {
       <main>
         <Hero />
         <Services />
-        <PortfolioPreview />
         <About />
-        <CallToAction />
+        <Contact />
       </main>
-      <Footer />
       <BackToTop />
     </div>
   );
